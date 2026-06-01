@@ -2,7 +2,7 @@
 from typing import List
 
 # 0: Bread, 1: Milk, 2: Eggs, 3: Butter, 4: Cheese
-prices: List[float] = [2.50, 3.10, 4.00, 5.20, 6.75]
+prices: float[List]=[2.50, 3.10, 4.00, 5.20, 6.75]
 
 print("📦 Full shelf:", prices)
 
